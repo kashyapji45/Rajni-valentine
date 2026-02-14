@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine’s Day — Rajni ❤️ Pranshul</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  height:100vh;
+  overflow:hidden;
+  color:#fff;
+}
+.scene{
+  position:absolute;
+  inset:0;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:24px;
+}
+.scene.active{
+  display:flex;
+  animation:fade 2s ease;
+}
+@keyframes fade{
+  from{opacity:0;transform:scale(1.08)}
+  to{opacity:1;transform:scale(1)}
+}
+.card{
+  max-width:420px;
+  background:rgba(0,0,0,0.55);
+  border-radius:32px;
+  padding:34px;
+  backdrop-filter:blur(20px);
+  box-shadow:0 70px 140px rgba(0,0,0,0.9);
+}
+h1,h2{margin:12px 0}
+p{font-size:16px;line-height:2}
+button{
+  margin-top:26px;
+  padding:15px 36px;
+  border:none;
+  border-radius:35px;
+  background:#fff;
+  color:#ff6b81;
+  font-size:15px;
+  cursor:pointer;
+}
+.signature{
+  margin-top:24px;
+  font-weight:bold;
+  font-size:17px;
+}
+.spark{
+  position:absolute;
+  font-size:18px;
+  animation:rise 12s linear infinite;
+}
+@keyframes rise{
+  from{transform:translateY(0);opacity:1}
+  to{transform:translateY(-170vh);opacity:0}
+}
+.bg1{background:radial-gradient(circle,#141e30,#243b55)}
+.bg2{background:linear-gradient(135deg,#41295a,#2F0743)}
+.bg3{background:linear-gradient(135deg,#232526,#414345)}
+.bg4{background:linear-gradient(135deg,#000428,#004e92)}
+.bg5{background:linear-gradient(135deg,#3a1c71,#d76d77,#ffaf7b)}
+.bg6{background:linear-gradient(135deg,#141e30,#2c3e50)}
+.bg7{background:linear-gradient(135deg,#000000,#434343)}
+.bg8{background:linear-gradient(135deg,#2b5876,#4e4376)}
+.bg9{background:linear-gradient(135deg,#232526,#000000)}
+.bg10{background:linear-gradient(135deg,#1c1c1c,#383838)}
+.bg11{background:radial-gradient(circle,#000,#000)}
+.bg12{background:linear-gradient(135deg,#000000,#1f1c2c)}
+</style>
+</head>
+
+<body>
+
+<div class="scene active bg1">
+<div class="card">
+<h1>Valentine’s Day ❤️</h1>
+<p>
+Not a perfect love story.<br>
+Not a movie scene.<br>
+Just us.
+</p>
+<button onclick="next()">Continue</button>
+</div>
+</div>
+
+<div class="scene bg2">
+<div class="card">
+<h2>Rajni…</h2>
+<p>
+I know things haven’t been easy lately.<br>
+Some days feel heavy.<br>
+Some words hurt more than they should.
+</p>
+<button onclick="next()">Next</button>
+</div>
+</div>
+
+<div class="scene bg3">
+<div class="card">
+<h2>But even now…</h2>
+<p>
+Even in silence.<br>
+Even in distance.<br>
+Even in confusion.<br>
+My heart still knows your name.
+</p>
+<button onclick="next()">Go on</button>
+</div>
+</div>
+
+<div class="scene bg4">
+<div class="card">
+<h2>This isn’t about perfection</h2>
+<p>
+It’s about choosing softness<br>
+when things feel rough.
+</p>
+<button onclick="next()">Next</button>
+</div>
+</div>
+
+<div class="scene bg5">
+<div class="card">
+<h2>I don’t need a perfect moment</h2>
+<p>
+I just need you.<br>
+Even the quiet version of you.<br>
+Even the tired version of us.
+</p>
+<button onclick="next()">Continue</button>
+</div>
+</div>
+
+<div class="scene bg6">
+<div class="card">
+<h2>You matter</h2>
+<p>
+Not because everything is easy.<br>
+But because even when it’s not,<br>
+you still mean something real to me.
+</p>
+<button onclick="next()">More</button>
+</div>
+</div>
+
+<div class="scene bg7">
+<div class="card">
+<h2>This love is not loud</h2>
+<p>
+It doesn’t shout.<br>
+It doesn’t demand.<br>
+It just stays… quietly.
+</p>
+<button onclick="next()">Next</button>
+</div>
+</div>
+
+<div class="scene bg8">
+<div class="card">
+<h2>If today feels complicated…</h2>
+<p>
+That’s okay.<br>
+We don’t have to fix everything today.<br>
+We just have to breathe.
+</p>
+<button onclick="next()">Keep going</button>
+</div>
+</div>
+
+<div class="scene bg9">
+<div class="card">
+<h2>Look at me</h2>
+<p>
+I’m not going anywhere right now.<br>
+I’m just here.<br>
+With love.
+</p>
+<button onclick="next()">Almost</button>
+</div>
+</div>
+
+<div class="scene bg10">
+<div class="card">
+<h2>No promises tonight</h2>
+<p>
+Just feelings.<br>
+Real ones.<br>
+Still yours.
+</p>
+<button onclick="next()">Stay</button>
+</div>
+</div>
+
+<div class="scene bg11">
+<div class="card">
+<h2>Happy Valentine’s Day</h2>
+<p>
+Even if it’s quiet.<br>
+Even if it’s emotional.<br>
+Even if it’s not perfect.
+</p>
+<button onclick="next()">Final</button>
+</div>
+</div>
+
+<div class="scene bg12">
+<div class="card">
+<h2>Rajni ❤️</h2>
+<p>
+Whatever phase we are in…<br>
+You are still someone<br>
+my heart feels deeply.
+</p>
+<div class="signature">
+With love,<br>
+Pranshul Kashyap
+</div>
+</div>
+</div>
+
+<script>
+let i=0;
+const scenes=document.querySelectorAll('.scene');
+function next(){
+  scenes[i].classList.remove('active');
+  i++;
+  if(i<scenes.length){scenes[i].classList.add('active')}
+}
+function spark(){
+  const s=document.createElement('div');
+  s.className='spark';
+  s.innerHTML='✨';
+  s.style.left=Math.random()*100+'vw';
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),12000);
+}
+setInterval(spark,500);
+</script>
+
+</body>
+</html>
